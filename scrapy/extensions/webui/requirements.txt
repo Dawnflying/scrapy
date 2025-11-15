@@ -1,0 +1,15 @@
+# Web UI Core Dependencies
+klein>=23.0.0  # Web framework built on Twisted
+werkzeug>=2.0.0  # Security utilities for password hashing
+
+# Optional AI Dependencies
+# Uncomment the one you want to use:
+
+# OpenAI
+# openai>=1.0.0
+
+# Anthropic Claude
+# anthropic>=0.7.0
+
+# For local models (Ollama, etc.)
+# requests>=2.28.0
